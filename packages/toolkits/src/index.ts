@@ -139,6 +139,7 @@ import posthog from './toolkits/posthog/manifest.js';
 import algolia from './toolkits/algolia/manifest.js';
 import deepseek from './toolkits/deepseek/manifest.js';
 import perplexity from './toolkits/perplexity/manifest.js';
+import auth0 from './toolkits/auth0/manifest.js';
 import type { ToolkitManifest } from './core/types.js';
 
 export const toolkits: ToolkitManifest[] = [
@@ -283,6 +284,7 @@ export const toolkits: ToolkitManifest[] = [
   algolia,
   deepseek,
   perplexity,
+  auth0,
 ];
 export {
   mathematics,
@@ -426,6 +428,7 @@ export {
   algolia,
   deepseek,
   perplexity,
+  auth0,
 };
 export * from './core/index.js';
 
