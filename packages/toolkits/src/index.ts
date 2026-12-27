@@ -138,6 +138,7 @@ import typeform from './toolkits/typeform/manifest.js';
 import posthog from './toolkits/posthog/manifest.js';
 import algolia from './toolkits/algolia/manifest.js';
 import deepseek from './toolkits/deepseek/manifest.js';
+import perplexity from './toolkits/perplexity/manifest.js';
 import type { ToolkitManifest } from './core/types.js';
 
 export const toolkits: ToolkitManifest[] = [
@@ -281,6 +282,7 @@ export const toolkits: ToolkitManifest[] = [
   posthog,
   algolia,
   deepseek,
+  perplexity,
 ];
 export {
   mathematics,
@@ -423,6 +425,7 @@ export {
   posthog,
   algolia,
   deepseek,
+  perplexity,
 };
 export * from './core/index.js';
 
