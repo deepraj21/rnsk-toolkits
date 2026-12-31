@@ -16,12 +16,13 @@ Manifest-driven toolkit registry for AI agents — connector definitions you pub
 
 ## Toolkits
 
-**8893 tools** across **140 toolkits** (run `npm run validate` for live counts).
+**8965 tools** across **143 toolkits** (run `npm run validate` for live counts).
 
 | Toolkit | Tools | Auth |
 |---------|------:|------|
 | mathematics | 9 | none |
 | asana | 153 | OAuth2 |
+| auth0 | 30 | service account |
 | cloudinary | 109 | service account |
 | mongodb | 27 | service account |
 | linear | 8 | OAuth2 |
@@ -61,6 +62,7 @@ Manifest-driven toolkit registry for AI agents — connector definitions you pub
 | gumroad | 7 | OAuth2 |
 | razorpay | 42 | basic auth |
 | paypal | 16 | service account |
+| perplexity | 15 | API key |
 | prometheus | 37 | service account |
 | docker-hub | 20 | service account |
 | dribbble | 12 | OAuth2 |
@@ -155,6 +157,7 @@ Manifest-driven toolkit registry for AI agents — connector definitions you pub
 | dropbox | 30 | bearer token |
 | mistral | 32 | bearer token |
 | canva | 42 | bearer token |
+| miro | 27 | OAuth2 |
 | spotify | 44 | OAuth2 |
 | typeform | 39 | OAuth2 |
 | posthog | 57 | service account |
@@ -222,7 +225,7 @@ See [sandbox/README.md](../../sandbox/README.md).
 
 ## Versioning
 
-Pre-1.0 (`0.0.x`): patch releases add toolkits and tools. Pin an exact version in production (`"0.0.18"`).
+Pre-1.0 (`0.0.x`): patch releases add toolkits and tools. Pin an exact version in production (`"0.0.19"`).
 
 ## Contributing
 

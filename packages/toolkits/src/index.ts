@@ -1,3 +1,10 @@
+// Must stay the first import: nothing else in src/ pulls in schema-helpers.ts, so
+// it is only discovered via the tsconfig include glob and would otherwise be
+// type-checked after every toolkit manifest. The compiler's shared type-relation
+// cache (16M entry cap) is saturated by the full toolkit set, so files checked
+// late in program order can fail with TS2859 "Excessive complexity comparing
+// types". Importing it here checks it first, while the cache is still empty.
+import './core/schema-helpers.js';
 import mathematics from './toolkits/mathematics/manifest.js';
 import asana from './toolkits/asana/manifest.js';
 import cloudinary from './toolkits/cloudinary/manifest.js';
@@ -133,6 +140,7 @@ import trello from './toolkits/trello/manifest.js';
 import dropbox from './toolkits/dropbox/manifest.js';
 import mistral from './toolkits/mistral/manifest.js';
 import canva from './toolkits/canva/manifest.js';
+import miro from './toolkits/miro/manifest.js';
 import spotify from './toolkits/spotify/manifest.js';
 import typeform from './toolkits/typeform/manifest.js';
 import posthog from './toolkits/posthog/manifest.js';
@@ -278,6 +286,7 @@ export const toolkits: ToolkitManifest[] = [
   dropbox,
   mistral,
   canva,
+  miro,
   spotify,
   typeform,
   posthog,
@@ -422,6 +431,7 @@ export {
   dropbox,
   mistral,
   canva,
+  miro,
   spotify,
   typeform,
   posthog,
